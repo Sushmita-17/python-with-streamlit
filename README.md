@@ -1,5 +1,3 @@
-# python with streamlit
-
 # Olympics Analysis (Streamlit)
 
 An interactive dashboard for exploring Olympic results. You pick Summer or Winter and then one of four views: medal tally, country-wise numbers, year-wise results, and a country's progress over the years.
